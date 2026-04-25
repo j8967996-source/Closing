@@ -1,0 +1,27 @@
+{
+  "ibt": 0,
+  "rate": 0.2,
+  "tax_ytd": 0,
+  "tax_booked": 2025752,
+  "tax_curr": -2025752,
+  "je": [
+    {
+      "branch": "HHG",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -2025752,
+      "credit": 0
+    },
+    {
+      "branch": "HHG",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -2025752
+    }
+  ]
+}

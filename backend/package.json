@@ -1,0 +1,14 @@
+{
+    "name": "allocation-backend",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "start": "node server.js",
+        "seed": "node sample/seed.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.19.2",
+        "xlsx": "^0.18.5"
+    }
+}

@@ -1,0 +1,43 @@
+{
+  "managed_hotels": ["HHO", "HSR", "HJH", "HNBV", "HNBR", "HNBG", "HCC", "HZG"],
+  "hotel_sub_map": {
+    "HHO": "HHO-000-000",
+    "HSR": "HSR-000-000",
+    "HJH": "HJH-000-000",
+    "HNBV": "HNV-000-000",
+    "HNBR": "HNR-000-000",
+    "HNBG": "NBG-000-000",
+    "HCC": "HCC-000-000",
+    "HZG": "HZG-000-000"
+  },
+  "csf_rate": 0.05,
+  "mgmt_fee_rate": 0.20,
+  "hotels_tax_rate": 0.20,
+  "hhg_tax_rate": 0.20,
+  "step1a_items": [
+    { "id": 1, "source": "ERP",    "from_branch": "HPOS", "to_branch": "HHO",  "shareholding": 1.0,   "type": "profit share", "sub_account": "HPK-000-000", "label": "Piece of Sky" },
+    { "id": 2, "source": "ERP",    "from_branch": "HSUN", "to_branch": "HNBR", "shareholding": 1.0,   "type": "profit share", "sub_account": "SUN-000-000", "label": "Sunmai" },
+    { "id": 3, "source": "ERP",    "from_branch": "ENGO", "to_branch": "HHG",  "shareholding": 0.325, "type": "profit share", "sub_account": "ENL-000-000", "label": "El Nido Go" },
+    { "id": 4, "source": "ERP",    "from_branch": "OSP1", "to_branch": "HHO",  "shareholding": 1.0,   "type": "profit share", "sub_account": "OP1-000-000", "label": "Oriental Spa 1" },
+    { "id": 5, "source": "ERP",    "from_branch": "OSP2", "to_branch": "HHG",  "shareholding": 1.0,   "type": "profit share", "sub_account": "OP2-000-000", "label": "Oriental Spa 2" },
+    { "id": 6, "source": "Manual", "from_branch": "Falafel",        "to_branch": "HHO",  "shareholding": null, "type": "profit share", "sub_account": "FAL-000-000", "label": "Falafel" },
+    { "id": 7, "source": "Manual", "from_branch": "Yo Nido",        "to_branch": "HHO",  "shareholding": null, "type": "profit share", "sub_account": "YND-000-000", "label": "Yo Nido" },
+    { "id": 8, "source": "Manual", "from_branch": "H&C Restaurant", "to_branch": "HSR",  "shareholding": null, "type": "profit share", "sub_account": "CHR-000-000", "label": "H&C Restaurant" },
+    { "id": 9, "source": "Manual", "from_branch": "Lechon",         "to_branch": "HHG",  "shareholding": null, "type": "profit share", "sub_account": "LEC-000-000", "label": "Lechon" },
+    { "id": 10,"source": "Manual", "from_branch": "Lechon",         "to_branch": "HHG",  "shareholding": null, "type": "Rental",       "sub_account": "LEC-000-000", "label": "Lechon (Rental)" },
+    { "id": 11,"source": "Manual", "from_branch": "La Mesa",        "to_branch": "HCOM", "shareholding": null, "type": "profit share", "sub_account": "000-000-F03", "label": "La Mesa", "account": "40130" },
+    { "id": 12,"source": "Manual", "from_branch": "La Mesa",        "to_branch": "HCOM", "shareholding": null, "type": "Rental",       "sub_account": "000-000-F03", "label": "La Mesa (Rental)", "account": "40130" },
+    { "id": 13,"source": "Manual", "from_branch": "Barber Shop",    "to_branch": "HHG",  "shareholding": null, "type": "profit share", "sub_account": "BBS-000-000", "label": "Barber Shop" },
+    { "id": 14,"source": "Manual", "from_branch": "Shuttle Van",    "to_branch": "HHG",  "shareholding": null, "type": "profit share", "sub_account": "NSH-000-000", "label": "Shuttle Van" }
+  ],
+  "step1b_items": [
+    { "id": 1, "from_branch": "Verde",    "to_branch": "HHO", "shareholding": 1.0,  "type": "profit share", "sub_account": "VER-000-000", "snapshot_code": "A_VRD_R" },
+    { "id": 2, "from_branch": "Grounded", "to_branch": "HSR", "shareholding": 0.5,  "type": "profit share", "sub_account": "GRC-000-000", "snapshot_code": "A_GND_R" },
+    { "id": 3, "from_branch": "Janu",     "to_branch": "HSR", "shareholding": 0.7,  "type": "profit share", "sub_account": "JNU-000-000", "snapshot_code": "A_JNU_R" }
+  ],
+  "step4_items": [
+    { "id": 1, "source": "ERP", "from_branch": "HSR", "to_branch": "HHG", "shareholding": 0.25, "type": "profit share", "sub_account": "HSR-000-000" },
+    { "id": 2, "source": "ERP", "from_branch": "HSR", "to_branch": "NA",  "shareholding": 0.75, "type": "profit share", "sub_account": "000-S10-000", "note": "Building Investor" },
+    { "id": 3, "source": "ERP", "from_branch": "HZG", "to_branch": "HHG", "shareholding": 1.0,  "type": "profit share", "sub_account": "HZG-000-000" }
+  ]
+}

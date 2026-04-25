@@ -1,0 +1,30 @@
+{
+  "period": "202601",
+  "step": "5",
+  "posted_at": "2026-04-23T03:24:33.103Z",
+  "ibt": 10151410.73,
+  "rate": 0.2,
+  "tax_ytd": 2030282.15,
+  "tax_booked": 2025752,
+  "tax_curr": 4530.15,
+  "je": [
+    {
+      "branch": "HHG",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202601 Accrual Income Tax",
+      "debit": 4530.15,
+      "credit": 0
+    },
+    {
+      "branch": "HHG",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202601 Accrual Income Tax",
+      "debit": 0,
+      "credit": 4530.15
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "step1a": {
+    "items": [
+      {
+        "id": 1,
+        "source": "ERP",
+        "from_branch": "HPOS",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "HPK-000-000",
+        "label": "Piece of Sky",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 2,
+        "source": "ERP",
+        "from_branch": "HSUN",
+        "to_branch": "HNBR",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "SUN-000-000",
+        "label": "Sunmai",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 3,
+        "source": "ERP",
+        "from_branch": "ENGO",
+        "to_branch": "HHG",
+        "shareholding": 0.325,
+        "type": "profit share",
+        "sub_account": "ENL-000-000",
+        "label": "El Nido Go",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 4,
+        "source": "ERP",
+        "from_branch": "OSP1",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "OP1-000-000",
+        "label": "Oriental Spa 1",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 5,
+        "source": "ERP",
+        "from_branch": "OSP2",
+        "to_branch": "HHG",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "OP2-000-000",
+        "label": "Oriental Spa 2",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 6,
+        "source": "Manual",
+        "from_branch": "Falafel",
+        "to_branch": "HHO",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "FAL-000-000",
+        "label": "Falafel",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 7,
+        "source": "Manual",
+        "from_branch": "Yo Nido",
+        "to_branch": "HHO",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "YND-000-000",
+        "label": "Yo Nido",
+        "ni": 1111111,
+        "share": 1111111
+      },
+      {
+        "id": 8,
+        "source": "Manual",
+        "from_branch": "H&C Restaurant",
+        "to_branch": "HSR",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "CHR-000-000",
+        "label": "H&C Restaurant",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 9,
+        "source": "Manual",
+        "from_branch": "Lechon",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "LEC-000-000",
+        "label": "Lechon",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 10,
+        "source": "Manual",
+        "from_branch": "Lechon",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "Rental",
+        "sub_account": "LEC-000-000",
+        "label": "Lechon (Rental)",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 11,
+        "source": "Manual",
+        "from_branch": "La Mesa",
+        "to_branch": "HCOM",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "000-000-F03",
+        "label": "La Mesa",
+        "account": "40130",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 12,
+        "source": "Manual",
+        "from_branch": "La Mesa",
+        "to_branch": "HCOM",
+        "shareholding": null,
+        "type": "Rental",
+        "sub_account": "000-000-F03",
+        "label": "La Mesa (Rental)",
+        "account": "40130",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 13,
+        "source": "Manual",
+        "from_branch": "Barber Shop",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "BBS-000-000",
+        "label": "Barber Shop",
+        "ni": null,
+        "share": null
+      },
+      {
+        "id": 14,
+        "source": "Manual",
+        "from_branch": "Shuttle Van",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "NSH-000-000",
+        "label": "Shuttle Van",
+        "ni": null,
+        "share": null
+      }
+    ],
+    "je": [
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "YND-000-000",
+        "proj": "X",
+        "desc": "202612 Investment Revenue - Yo Nido",
+        "debit": 0,
+        "credit": 1111111
+      },
+      {
+        "branch": "HHO",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202612 Investment Revenue - Yo Nido",
+        "debit": 1111111,
+        "credit": 0
+      }
+    ],
+    "total_erp": 0
+  },
+  "step1b": {
+    "items": [
+      {
+        "id": 1,
+        "from_branch": "Verde",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "VER-000-000",
+        "snapshot_code": "A_VRD_R",
+        "ref_amount": 0,
+        "email_amount": 0,
+        "share": 0
+      },
+      {
+        "id": 2,
+        "from_branch": "Grounded",
+        "to_branch": "HSR",
+        "shareholding": 0.5,
+        "type": "profit share",
+        "sub_account": "GRC-000-000",
+        "snapshot_code": "A_GND_R",
+        "ref_amount": 0,
+        "email_amount": 0,
+        "share": 0
+      },
+      {
+        "id": 3,
+        "from_branch": "Janu",
+        "to_branch": "HSR",
+        "shareholding": 0.7,
+        "type": "profit share",
+        "sub_account": "JNU-000-000",
+        "snapshot_code": "A_JNU_R",
+        "ref_amount": 0,
+        "email_amount": 0,
+        "share": 0
+      }
+    ],
+    "je": [
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "VER-000-000",
+        "proj": "X",
+        "desc": "202612 Operator's Profit Shares - Verde (100%)",
+        "debit": 0,
+        "credit": 0
+      },
+      {
+        "branch": "HSR",
+        "account": "61100",
+        "sub_account": "GRC-000-000",
+        "proj": "X",
+        "desc": "202612 Operator's Profit Shares - Grounded (50%)",
+        "debit": 0,
+        "credit": 0
+      },
+      {
+        "branch": "HSR",
+        "account": "61100",
+        "sub_account": "JNU-000-000",
+        "proj": "X",
+        "desc": "202612 Operator's Profit Shares - Janu (70%)",
+        "debit": 0,
+        "credit": 0
+      }
+    ],
+    "total": 0
+  }
+}

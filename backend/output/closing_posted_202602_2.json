@@ -1,0 +1,387 @@
+{
+  "period": "202602",
+  "step": "2",
+  "posted_at": "2026-04-23T03:24:53.932Z",
+  "hotels": [
+    {
+      "branch": "HHO",
+      "r_tot": 22511200.48,
+      "a_codes": [
+        {
+          "line_code": "A_VRD_R",
+          "amount": 1281417.2
+        },
+        {
+          "line_code": "A_POS_R",
+          "amount": -349335
+        },
+        {
+          "line_code": "A_SPA_R",
+          "amount": 1029136.65
+        },
+        {
+          "line_code": "A_3BF_R",
+          "amount": 168000
+        }
+      ],
+      "a_sum": 2129218.85,
+      "revenue": 24640419.33,
+      "op_inc": 13687809.24,
+      "csf": 1232020.97,
+      "csf_booked": 1235871.75,
+      "csf_diff": -3850.78,
+      "mgmt_fee": 2491157.65,
+      "mgmt_fee_booked": 2505590.65,
+      "mgmt_fee_diff": -14433,
+      "sub_account": "HHO-000-000"
+    },
+    {
+      "branch": "HSR",
+      "r_tot": 15207905.89,
+      "a_codes": [
+        {
+          "line_code": "A_GND_R",
+          "amount": 304918.22
+        },
+        {
+          "line_code": "A_JNU_R",
+          "amount": 50264.14
+        }
+      ],
+      "a_sum": 355182.36,
+      "revenue": 15563088.25,
+      "op_inc": 8870108.43,
+      "csf": 778154.41,
+      "csf_booked": 801170.4,
+      "csf_diff": -23015.99,
+      "mgmt_fee": 1618390.8,
+      "mgmt_fee_booked": 1691090.72,
+      "mgmt_fee_diff": -72699.92,
+      "sub_account": "HSR-000-000"
+    },
+    {
+      "branch": "HJH",
+      "r_tot": 2779533.48,
+      "a_codes": [],
+      "a_sum": 0,
+      "revenue": 2779533.48,
+      "op_inc": 1333041.22,
+      "csf": 138976.67,
+      "csf_booked": 141506.65,
+      "csf_diff": -2529.98,
+      "mgmt_fee": 238812.91,
+      "mgmt_fee_booked": 248426.87,
+      "mgmt_fee_diff": -9613.96,
+      "sub_account": "HJH-000-000"
+    },
+    {
+      "branch": "HNBV",
+      "r_tot": 10248626.48,
+      "a_codes": [],
+      "a_sum": 0,
+      "revenue": 10248626.48,
+      "op_inc": 5759391.59,
+      "csf": 512431.32,
+      "csf_booked": 526291.3,
+      "csf_diff": -13859.98,
+      "mgmt_fee": 1049392.05,
+      "mgmt_fee_booked": 1102060.14,
+      "mgmt_fee_diff": -52668.09,
+      "sub_account": "HNV-000-000"
+    },
+    {
+      "branch": "HNBR",
+      "r_tot": 11270038.39,
+      "a_codes": [
+        {
+          "line_code": "A_SMR_R",
+          "amount": 168984
+        }
+      ],
+      "a_sum": 168984,
+      "revenue": 11439022.39,
+      "op_inc": 6436531.68,
+      "csf": 571951.12,
+      "csf_booked": 582351.1,
+      "csf_diff": -10399.98,
+      "mgmt_fee": 1172916.11,
+      "mgmt_fee_booked": 1221882.78,
+      "mgmt_fee_diff": -48966.67,
+      "sub_account": "HNR-000-000"
+    },
+    {
+      "branch": "HNBG",
+      "r_tot": 8591794.46,
+      "a_codes": [],
+      "a_sum": 0,
+      "revenue": 8591794.46,
+      "op_inc": 4787977.23,
+      "csf": 429589.72,
+      "csf_booked": 436404.7,
+      "csf_diff": -6814.98,
+      "mgmt_fee": 871677.5,
+      "mgmt_fee_booked": 899081.06,
+      "mgmt_fee_diff": -27403.56,
+      "sub_account": "NBG-000-000"
+    },
+    {
+      "branch": "HCC",
+      "r_tot": 2905237.17,
+      "a_codes": [],
+      "a_sum": 0,
+      "revenue": 2905237.17,
+      "op_inc": 1809024.06,
+      "csf": 145261.86,
+      "csf_booked": 159199.85,
+      "csf_diff": -13937.99,
+      "mgmt_fee": 332752.44,
+      "mgmt_fee_booked": 385716.83,
+      "mgmt_fee_diff": -52964.39,
+      "sub_account": "HCC-000-000"
+    },
+    {
+      "branch": "HZG",
+      "r_tot": 5268980.04,
+      "a_codes": [],
+      "a_sum": 0,
+      "revenue": 5268980.04,
+      "op_inc": 3051642.21,
+      "csf": 263449,
+      "csf_booked": 272914,
+      "csf_diff": -9465,
+      "mgmt_fee": 557638.64,
+      "mgmt_fee_booked": 593605.6,
+      "mgmt_fee_diff": -35966.96,
+      "sub_account": "HZG-000-000"
+    }
+  ],
+  "ar_entries": [
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HHO-000-000",
+      "desc": "202602 Management Expense-HHO",
+      "amount": -14433
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HSR-000-000",
+      "desc": "202602 Management Expense-HSR",
+      "amount": -72699.92
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HJH-000-000",
+      "desc": "202602 Management Expense-HJH",
+      "amount": -9613.96
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HNV-000-000",
+      "desc": "202602 Management Expense-HNBV",
+      "amount": -52668.09
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HNR-000-000",
+      "desc": "202602 Management Expense-HNBR",
+      "amount": -48966.67
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "NBG-000-000",
+      "desc": "202602 Management Expense-HNBG",
+      "amount": -27403.56
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HCC-000-000",
+      "desc": "202602 Management Expense-HCC",
+      "amount": -52964.39
+    },
+    {
+      "branch": "HHG",
+      "account": "61200",
+      "sub_account": "HZG-000-000",
+      "desc": "202602 Management Expense-HZG",
+      "amount": -35966.96
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HHO-000-000",
+      "desc": "202602 Corporate Service Fee-HHO",
+      "amount": -3850.78
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HSR-000-000",
+      "desc": "202602 Corporate Service Fee-HSR",
+      "amount": -23015.99
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HJH-000-000",
+      "desc": "202602 Corporate Service Fee-HJH",
+      "amount": -2529.98
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HNV-000-000",
+      "desc": "202602 Corporate Service Fee-HNBV",
+      "amount": -13859.98
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HNR-000-000",
+      "desc": "202602 Corporate Service Fee-HNBR",
+      "amount": -10399.98
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "NBG-000-000",
+      "desc": "202602 Corporate Service Fee-HNBG",
+      "amount": -6814.98
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HCC-000-000",
+      "desc": "202602 Corporate Service Fee-HCC",
+      "amount": -13937.99
+    },
+    {
+      "branch": "HHG",
+      "account": "61300",
+      "sub_account": "HZG-000-000",
+      "desc": "202602 Corporate Service Fee-HZG",
+      "amount": -9465
+    }
+  ],
+  "ap_entries": [
+    {
+      "branch": "HHO",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -14433
+    },
+    {
+      "branch": "HSR",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -72699.92
+    },
+    {
+      "branch": "HJH",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -9613.96
+    },
+    {
+      "branch": "HNBV",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -52668.09
+    },
+    {
+      "branch": "HNBR",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -48966.67
+    },
+    {
+      "branch": "HNBG",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -27403.56
+    },
+    {
+      "branch": "HCC",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -52964.39
+    },
+    {
+      "branch": "HZG",
+      "account": "62200",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Management Expense",
+      "amount": -35966.96
+    },
+    {
+      "branch": "HHO",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -3850.78
+    },
+    {
+      "branch": "HSR",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -23015.99
+    },
+    {
+      "branch": "HJH",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -2529.98
+    },
+    {
+      "branch": "HNBV",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -13859.98
+    },
+    {
+      "branch": "HNBR",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -10399.98
+    },
+    {
+      "branch": "HNBG",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -6814.98
+    },
+    {
+      "branch": "HCC",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -13937.99
+    },
+    {
+      "branch": "HZG",
+      "account": "62300",
+      "sub_account": "HHG-000-000",
+      "desc": "202602 Corporate Service Fee",
+      "amount": -9465
+    }
+  ],
+  "total": -398591.23
+}

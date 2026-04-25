@@ -1,0 +1,242 @@
+{
+  "hotels": [
+    {
+      "branch": "HHO",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 1669348.2,
+      "tax_curr": -1669348.2
+    },
+    {
+      "branch": "HSR",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 1121287.6,
+      "tax_curr": -1121287.6
+    },
+    {
+      "branch": "HJH",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 178741.6,
+      "tax_curr": -178741.6
+    },
+    {
+      "branch": "HNBV",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 766203.8,
+      "tax_curr": -766203.8
+    },
+    {
+      "branch": "HNBR",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 865172.8,
+      "tax_curr": -865172.8
+    },
+    {
+      "branch": "HNBG",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 628598.2,
+      "tax_curr": -628598.2
+    },
+    {
+      "branch": "HCC",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 223573.6,
+      "tax_curr": -223573.6
+    },
+    {
+      "branch": "HZG",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 239116.2,
+      "tax_curr": -239116.2
+    },
+    {
+      "_custom": true,
+      "branch": "HGG",
+      "ebt": 0,
+      "rate": 0.2,
+      "tax_ytd": 0,
+      "tax_booked": 0,
+      "tax_curr": 0
+    }
+  ],
+  "je": [
+    {
+      "branch": "HHO",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -1669348.2,
+      "credit": 0
+    },
+    {
+      "branch": "HHO",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -1669348.2
+    },
+    {
+      "branch": "HSR",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -1121287.6,
+      "credit": 0
+    },
+    {
+      "branch": "HSR",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -1121287.6
+    },
+    {
+      "branch": "HJH",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -178741.6,
+      "credit": 0
+    },
+    {
+      "branch": "HJH",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -178741.6
+    },
+    {
+      "branch": "HNBV",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -766203.8,
+      "credit": 0
+    },
+    {
+      "branch": "HNBV",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -766203.8
+    },
+    {
+      "branch": "HNBR",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -865172.8,
+      "credit": 0
+    },
+    {
+      "branch": "HNBR",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -865172.8
+    },
+    {
+      "branch": "HNBG",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -628598.2,
+      "credit": 0
+    },
+    {
+      "branch": "HNBG",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -628598.2
+    },
+    {
+      "branch": "HCC",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -223573.6,
+      "credit": 0
+    },
+    {
+      "branch": "HCC",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -223573.6
+    },
+    {
+      "branch": "HZG",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": -239116.2,
+      "credit": 0
+    },
+    {
+      "branch": "HZG",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": -239116.2
+    },
+    {
+      "branch": "HGG",
+      "account": "64000",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HGG",
+      "account": "20306",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Accrual Income Tax",
+      "debit": 0,
+      "credit": 0
+    }
+  ],
+  "total": -5692042
+}

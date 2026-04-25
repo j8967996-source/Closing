@@ -1,0 +1,561 @@
+{
+  "period": "202601",
+  "step": "1",
+  "posted_at": "2026-04-19T02:47:16.555Z",
+  "step1a": {
+    "items": [
+      {
+        "id": 1,
+        "source": "ERP",
+        "from_branch": "HPOS",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "HPK-000-000",
+        "label": "Piece of Sky",
+        "ni": -217330.29,
+        "share": -217330.29
+      },
+      {
+        "id": 2,
+        "source": "ERP",
+        "from_branch": "HSUN",
+        "to_branch": "HNBR",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "SUN-000-000",
+        "label": "Sunmai",
+        "ni": 170650.58,
+        "share": 170650.58
+      },
+      {
+        "id": 3,
+        "source": "ERP",
+        "from_branch": "ENGO",
+        "to_branch": "HHG",
+        "shareholding": 0.325,
+        "type": "profit share",
+        "sub_account": "ENL-000-000",
+        "label": "El Nido Go",
+        "ni": 190035.94,
+        "share": 61761.68
+      },
+      {
+        "id": 4,
+        "source": "ERP",
+        "from_branch": "OSP1",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "OP1-000-000",
+        "label": "Oriental Spa 1",
+        "ni": 1213488.87,
+        "share": 1213488.87
+      },
+      {
+        "id": 5,
+        "source": "ERP",
+        "from_branch": "OSP2",
+        "to_branch": "HHG",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "OP2-000-000",
+        "label": "Oriental Spa 2",
+        "ni": 2215161.48,
+        "share": 2215161.48
+      },
+      {
+        "id": 6,
+        "source": "Manual",
+        "from_branch": "Falafel",
+        "to_branch": "HHO",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "FAL-000-000",
+        "label": "Falafel",
+        "ni": 60000,
+        "share": 60000
+      },
+      {
+        "id": 7,
+        "source": "Manual",
+        "from_branch": "Yo Nido",
+        "to_branch": "HHO",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "YND-000-000",
+        "label": "Yo Nido",
+        "ni": 1234,
+        "share": 1234
+      },
+      {
+        "id": 8,
+        "source": "Manual",
+        "from_branch": "H&C Restaurant",
+        "to_branch": "HSR",
+        "shareholding": 0.5,
+        "type": "profit share",
+        "sub_account": "CHR-000-000",
+        "label": "H&C Restaurant",
+        "ni": 2000000,
+        "share": 1000000
+      },
+      {
+        "id": 9,
+        "source": "Manual",
+        "from_branch": "Lechon",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "LEC-000-000",
+        "label": "Lechon",
+        "ni": 6666,
+        "share": 6666
+      },
+      {
+        "id": 10,
+        "source": "Manual",
+        "from_branch": "Lechon",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "Rental",
+        "sub_account": "LEC-000-000",
+        "label": "Lechon (Rental)",
+        "ni": 15000,
+        "share": 15000
+      },
+      {
+        "id": 11,
+        "source": "Manual",
+        "from_branch": "La Mesa",
+        "to_branch": "HCOM",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "000-000-F03",
+        "label": "La Mesa",
+        "account": "40130",
+        "ni": 0,
+        "share": 0
+      },
+      {
+        "id": 12,
+        "source": "Manual",
+        "from_branch": "La Mesa",
+        "to_branch": "HCOM",
+        "shareholding": null,
+        "type": "Rental",
+        "sub_account": "000-000-F03",
+        "label": "La Mesa (Rental)",
+        "account": "40130",
+        "ni": 50000,
+        "share": 50000
+      },
+      {
+        "id": 13,
+        "source": "Manual",
+        "from_branch": "Barber Shop",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "BBS-000-000",
+        "label": "Barber Shop",
+        "ni": 1000,
+        "share": 1000
+      },
+      {
+        "id": 14,
+        "source": "Manual",
+        "from_branch": "Shuttle Van",
+        "to_branch": "HHG",
+        "shareholding": null,
+        "type": "profit share",
+        "sub_account": "NSH-000-000",
+        "label": "Shuttle Van",
+        "ni": 1000,
+        "share": 1000
+      },
+      {
+        "_custom": true,
+        "source": "Manual",
+        "from_branch": "123",
+        "to_branch": "HHG",
+        "shareholding": 0.3,
+        "type": "profit share",
+        "sub_account": "",
+        "label": "",
+        "account": "",
+        "ni": 5555555,
+        "share": 1666666.5,
+        "id": 15
+      }
+    ],
+    "je": [
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "HPK-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Piece of Sky",
+        "debit": 217330.29,
+        "credit": 0
+      },
+      {
+        "branch": "HPOS",
+        "account": "30220",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Piece of Sky",
+        "debit": 0,
+        "credit": 217330.29
+      },
+      {
+        "branch": "HNBR",
+        "account": "61100",
+        "sub_account": "SUN-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Sunmai",
+        "debit": 0,
+        "credit": 170650.58
+      },
+      {
+        "branch": "HSUN",
+        "account": "30220",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Sunmai",
+        "debit": 170650.58,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "ENL-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - El Nido Go",
+        "debit": 0,
+        "credit": 61761.68
+      },
+      {
+        "branch": "ENGO",
+        "account": "30220",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - El Nido Go",
+        "debit": 61761.68,
+        "credit": 0
+      },
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "OP1-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Oriental Spa 1",
+        "debit": 0,
+        "credit": 1213488.87
+      },
+      {
+        "branch": "OSP1",
+        "account": "30220",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Oriental Spa 1",
+        "debit": 1213488.87,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "OP2-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Oriental Spa 2",
+        "debit": 0,
+        "credit": 2215161.48
+      },
+      {
+        "branch": "OSP2",
+        "account": "30220",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Oriental Spa 2",
+        "debit": 2215161.48,
+        "credit": 0
+      },
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "FAL-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Falafel",
+        "debit": 0,
+        "credit": 60000
+      },
+      {
+        "branch": "HHO",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Falafel",
+        "debit": 60000,
+        "credit": 0
+      },
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "YND-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Yo Nido",
+        "debit": 0,
+        "credit": 1234
+      },
+      {
+        "branch": "HHO",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Yo Nido",
+        "debit": 1234,
+        "credit": 0
+      },
+      {
+        "branch": "HSR",
+        "account": "61100",
+        "sub_account": "CHR-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - H&C Restaurant",
+        "debit": 0,
+        "credit": 1000000
+      },
+      {
+        "branch": "HSR",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - H&C Restaurant",
+        "debit": 1000000,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "LEC-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Lechon",
+        "debit": 0,
+        "credit": 6666
+      },
+      {
+        "branch": "HHG",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Lechon",
+        "debit": 6666,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "LEC-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Lechon (Rental)",
+        "debit": 0,
+        "credit": 15000
+      },
+      {
+        "branch": "HHG",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Lechon (Rental)",
+        "debit": 15000,
+        "credit": 0
+      },
+      {
+        "branch": "HCOM",
+        "account": "40130",
+        "sub_account": "000-000-F03",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - La Mesa (Rental)",
+        "debit": 0,
+        "credit": 50000
+      },
+      {
+        "branch": "HCOM",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - La Mesa (Rental)",
+        "debit": 50000,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "BBS-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Barber Shop",
+        "debit": 0,
+        "credit": 1000
+      },
+      {
+        "branch": "HHG",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Barber Shop",
+        "debit": 1000,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "NSH-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Shuttle Van",
+        "debit": 0,
+        "credit": 1000
+      },
+      {
+        "branch": "HHG",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - Shuttle Van",
+        "debit": 1000,
+        "credit": 0
+      },
+      {
+        "branch": "HHG",
+        "account": "61100",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - 123",
+        "debit": 0,
+        "credit": 1666666.5
+      },
+      {
+        "branch": "HHG",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Investment Revenue - 123",
+        "debit": 1666666.5,
+        "credit": 0
+      }
+    ],
+    "total_erp": 3878392.9
+  },
+  "step1b": {
+    "items": [
+      {
+        "id": 1,
+        "from_branch": "Verde",
+        "to_branch": "HHO",
+        "shareholding": 1,
+        "type": "profit share",
+        "sub_account": "VER-000-000",
+        "snapshot_code": "A_VRD_R",
+        "ref_amount": 1281417.2,
+        "email_amount": 1000000,
+        "share": 1000000
+      },
+      {
+        "id": 2,
+        "from_branch": "Grounded",
+        "to_branch": "HSR",
+        "shareholding": 0.5,
+        "type": "profit share",
+        "sub_account": "GRC-000-000",
+        "snapshot_code": "A_GND_R",
+        "ref_amount": 304918.22,
+        "email_amount": 304918.22,
+        "share": 152459.11
+      },
+      {
+        "id": 3,
+        "from_branch": "Janu",
+        "to_branch": "HSR",
+        "shareholding": 0.7,
+        "type": "profit share",
+        "sub_account": "JNU-000-000",
+        "snapshot_code": "A_JNU_R",
+        "ref_amount": 50264.14,
+        "email_amount": 50264.14,
+        "share": 35184.9
+      },
+      {
+        "_custom": true,
+        "from_branch": "123",
+        "to_branch": "hsr",
+        "shareholding": 0.9,
+        "type": "profit share",
+        "sub_account": "",
+        "snapshot_code": "",
+        "ref_amount": 0,
+        "email_amount": 100000,
+        "share": 90000,
+        "id": 4
+      }
+    ],
+    "je": [
+      {
+        "branch": "HHO",
+        "account": "61100",
+        "sub_account": "VER-000-000",
+        "proj": "X",
+        "desc": "202601 Operator's Profit Shares - Verde (100.0%)",
+        "debit": 0,
+        "credit": 1000000
+      },
+      {
+        "branch": "HSR",
+        "account": "61100",
+        "sub_account": "GRC-000-000",
+        "proj": "X",
+        "desc": "202601 Operator's Profit Shares - Grounded (50.0%)",
+        "debit": 0,
+        "credit": 152459.11
+      },
+      {
+        "branch": "HSR",
+        "account": "61100",
+        "sub_account": "JNU-000-000",
+        "proj": "X",
+        "desc": "202601 Operator's Profit Shares - Janu (70.0%)",
+        "debit": 0,
+        "credit": 35184.9
+      },
+      {
+        "branch": "hsr",
+        "account": "61100",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Operator's Profit Shares - 123 (90.0%)",
+        "debit": 0,
+        "credit": 90000
+      },
+      {
+        "_id": 1,
+        "_custom": true,
+        "branch": "HPP",
+        "account": "61100",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "",
+        "debit": 11111,
+        "credit": 0
+      },
+      {
+        "_balancing": true,
+        "branch": "VIP",
+        "account": "20590",
+        "sub_account": "000-000-000",
+        "proj": "X",
+        "desc": "202601 Operator's Profit Shares — balancing entry",
+        "debit": 1266533.01,
+        "credit": 0
+      }
+    ],
+    "total": 1187644.01
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "source": "ERP",
+      "from_branch": "HSR",
+      "to_branch": "HHG",
+      "shareholding": 0.25,
+      "type": "profit share",
+      "sub_account": "HSR-000-000",
+      "ni": 4097807.49,
+      "share_ytd": 1024451.87,
+      "share_booked": 1024451.87,
+      "share": 0
+    },
+    {
+      "id": 2,
+      "source": "ERP",
+      "from_branch": "HSR",
+      "to_branch": "NA",
+      "shareholding": 0.75,
+      "type": "profit share",
+      "sub_account": "000-S10-000",
+      "note": "Building Investor",
+      "ni": 4097807.49,
+      "share_ytd": 3073355.62,
+      "share_booked": 3073355.62,
+      "share": 0
+    },
+    {
+      "id": 3,
+      "source": "ERP",
+      "from_branch": "HZG",
+      "to_branch": "HHG",
+      "shareholding": 1,
+      "type": "profit share",
+      "sub_account": "HZG-000-000",
+      "ni": 766984.43,
+      "share_ytd": 766984.43,
+      "share_booked": 766984.43,
+      "share": 0
+    }
+  ],
+  "je": [
+    {
+      "branch": "HHG",
+      "account": "61100",
+      "sub_account": "HSR-000-000",
+      "proj": "X",
+      "desc": "202602 Investment Revenue - HSR (25%)",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HSR",
+      "account": "30200",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Investment Revenue - HSR (25%)",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HSR",
+      "account": "30230",
+      "sub_account": "000-S10-000",
+      "proj": "X",
+      "desc": "202602 Shares allocation — Building Investor 75%",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HSR",
+      "account": "30200",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Shares allocation — Building Investor 75%",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HHG",
+      "account": "61100",
+      "sub_account": "HZG-000-000",
+      "proj": "X",
+      "desc": "202602 Investment Revenue - HZG (100%)",
+      "debit": 0,
+      "credit": 0
+    },
+    {
+      "branch": "HZG",
+      "account": "30200",
+      "sub_account": "000-000-000",
+      "proj": "X",
+      "desc": "202602 Investment Revenue - HZG (100%)",
+      "debit": 0,
+      "credit": 0
+    }
+  ],
+  "total": 0
+}
